@@ -3,5 +3,5 @@
   description: Checks that every include has a "// for" comment
   entry: cpp-for-comment-on-include
   language: python
-  stages: [commit, push, manual]
+  stages: [pre-commit, pre-push, manual]
   types: [c++]
